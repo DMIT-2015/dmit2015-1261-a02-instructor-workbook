@@ -93,6 +93,10 @@ Follow the code and lesson instructions in the dmit2015-jakarta-rest-todo-demo-m
 
 Follow the code and lesson instructions in the dmit2015-microprofile-jwt-demo-main https://github.com/DMIT-2015/dmit2015-microprofile-jwt-demo folder. Inside you will find three project both has multiple readmes with code and explanation.
 
+## Week 14 – Batch Processing
+
+Follow the code and lesson instructions in the dmit2015-etl-process-dwpubssales. Inside you will find three project both has multiple readmes with code and explanation.
+
 
 ## How to Use This Repository
 
