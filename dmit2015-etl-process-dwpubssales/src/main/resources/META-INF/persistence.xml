@@ -3,7 +3,22 @@
              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
              xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
              version="3.2">
-    <persistence-unit name="default">
+
+    <persistence-unit name="mssql-dwpubsales-jpa-pu"
+                      transaction-type="JTA">
+
+        <jta-data-source>java:app/datasources/MSSQLServerDWPubsSalesDS</jta-data-source>
+
+        <properties>
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.SQLServerDialect"/>
+
+            <property name="jakarta.persistence.schema-generation.database.action"
+                      value="none"/>
+
+            <property name="hibernate.jdbc.batch_size"
+                      value="50"/>
+        </properties>
 
     </persistence-unit>
 </persistence>

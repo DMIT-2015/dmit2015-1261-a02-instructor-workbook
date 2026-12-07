@@ -1,0 +1,11 @@
+### Start the DWPubsSales ETL batch job
+POST http://localhost:8080/restapi/batch-jobs/batchletETLProcessForDWPubsSales
+Accept: application/json
+
+### Retrieve batch job execution status
+GET http://localhost:8080/restapi/batch-jobs/1
+Accept: application/json
+
+### Retrieve known batch job names (Optional)
+GET http://localhost:8080/restapi/batch-jobs/jobnames
+Accept: application/json
