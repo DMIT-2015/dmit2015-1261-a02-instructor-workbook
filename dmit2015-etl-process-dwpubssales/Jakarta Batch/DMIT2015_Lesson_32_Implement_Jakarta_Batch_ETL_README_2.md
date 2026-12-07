@@ -34,15 +34,11 @@ This separates the processing logic from the workflow configuration.
 
 ## 2. Create LoggerProducer
 
-In the `common.producer` package, use the following IntelliJ file template:
-
-**DMIT2015 CDI LoggerProducer**
-
+In the `common.producer` package, add the following code
 File:
 
 `src/main/java/common/producer/LoggerProducer.java`
 
-If the template is unavailable, use the following code:
 
 ```java
 package common.producer;
@@ -73,9 +69,7 @@ This allows our batchlet to inject a logger for reporting processing errors.
 
 ### Step 3.1 — Create ExecuteMultiLineSQLStatementBatchlet
 
-In the `common.batch` package, use the following IntelliJ file template:
-
-**DMIT2015 Batch Processing Execute MultiLine SQL Statement Batchlet**
+In the `common.batch` package, add the code:
 
 File:
 
@@ -497,7 +491,7 @@ We do not need to write a Java loop to execute the 11 SQL scripts. Jakarta Batch
 
 ### Step 5.1 — Create BatchJobResource
 
-In the `common.batch` package, use the DMIT2015 BatchJobResource IntelliJ file template.
+In the `common.batch` package, add the following code:
 
 File:
 
