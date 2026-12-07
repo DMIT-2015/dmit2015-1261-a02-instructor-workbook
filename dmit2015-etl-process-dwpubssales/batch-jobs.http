@@ -3,7 +3,7 @@ POST http://localhost:8080/restapi/batch-jobs/batchletETLProcessForDWPubsSales
 Accept: application/json
 
 ### Retrieve batch job execution status
-GET http://localhost:8080/restapi/batch-jobs/1
+GET http://localhost:8080/restapi/batch-jobs/2
 Accept: application/json
 
 ### Retrieve known batch job names (Optional)

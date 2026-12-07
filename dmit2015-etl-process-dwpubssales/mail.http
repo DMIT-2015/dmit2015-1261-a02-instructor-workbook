@@ -1,0 +1,19 @@
+### Send a plain text email
+POST http://localhost:8080/restapi/mail
+Content-Type: application/json
+
+{
+  "mailToAddresses": "rafatbin2@gmail.com",
+  "mailSubject": "DMIT2015 Jakarta Mail Test",
+  "mailText": "Jakarta Mail is working!"
+}
+
+### Send an HTML email
+POST http://localhost:8080/restapi/mail/html
+Content-Type: application/json
+
+{
+  "mailToAddresses": "rafatbin2@gmail.com",
+  "mailSubject": "DMIT2015 HTML Email Test",
+  "mailText": "<html><body><h2>Jakarta Mail HTML Test</h2><p>HTML email is working!</p><table style='border-collapse:collapse;' border='1' cellpadding='8'><tr><th>Component</th><th>Status</th></tr><tr><td>WildFly Mail</td><td>Working</td></tr><tr><td>Jakarta Mail</td><td>Working</td></tr></table></body></html>"
+}
