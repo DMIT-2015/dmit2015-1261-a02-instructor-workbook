@@ -95,7 +95,7 @@ Follow the code and lesson instructions in the dmit2015-microprofile-jwt-demo-ma
 
 ## Week 14 – Batch Processing
 
-Follow the code and lesson instructions in the dmit2015-etl-process-dwpubssales. Inside you will find three project both has multiple readmes with code and explanation.
+Follow the code and lesson instructions in the dmit2015-etl-process-dwpubssales. Inside you will find multiple readmes with code and explanation.
 
 
 ## How to Use This Repository
